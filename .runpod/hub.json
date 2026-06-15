@@ -1,0 +1,10 @@
+{
+  "title": "Kokoro TTS (Diane)",
+  "description": "Serverless Kokoro-82M TTS. Sentence-chunked (no truncation), voice mixing via comma, French ff_siwis baked in. WAV/OGG/FLAC base64 output.",
+  "type": "serverless",
+  "category": "audio",
+  "config": {
+    "runsOn": "GPU",
+    "containerDiskInGb": 20
+  }
+}

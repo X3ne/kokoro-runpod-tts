@@ -1,0 +1,24 @@
+{
+  "tests": [
+    {
+      "name": "fr_basic",
+      "input": { "input": { "text": "Bonjour, ceci est un test de synthèse vocale française.", "voice": "ff_siwis", "format": "wav" } },
+      "timeout": 120000
+    },
+    {
+      "name": "voice_mix",
+      "input": { "input": { "text": "Ceci est un test de voix mixée.", "voice": "ff_siwis,af_heart", "format": "wav" } },
+      "timeout": 120000
+    },
+    {
+      "name": "en_basic",
+      "input": { "input": { "text": "Hello, this is a quick English test.", "voice": "af_heart", "lang_code": "a", "format": "wav" } },
+      "timeout": 120000
+    }
+  ],
+  "config": {
+    "gpuTypeId": "NVIDIA L4",
+    "gpuCount": 1,
+    "allowedCudaVersions": ["12.8", "12.6", "12.4", "12.3", "12.2", "12.1"]
+  }
+}
